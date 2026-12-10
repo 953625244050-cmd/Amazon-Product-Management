@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon Product Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Amazon Product Management</h1>
+
+    <div class="container">
+        <h2>Add New Product</h2>
+
+        <input type="text" id="productName"
+        placeholder="Enter Product Name">
+
+        <input type="number" id="productPrice"
+        placeholder="Enter Product Price">
+
+        <input type="number" id="productQuantity"
+        placeholder="Enter Quantity">
+
+        <button onclick="addProduct()">Add Product</button>
+
+        <h2>Product List</h2>
+        <input
+    type="text"
+    id="searchProduct"
+    placeholder="Search Product..."
+    onkeyup="searchProduct()"
+>
+
+        <div id="productList"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
